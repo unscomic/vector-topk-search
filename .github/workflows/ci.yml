@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build
+        run: g++ -O2 -std=c++11 -march=native src/main.cpp -o vector_topk
+
+      - name: Run sample
+        run: |
+          ./vector_topk examples/sample.in examples/sample.out
+          diff -u examples/sample.out.expected examples/sample.out

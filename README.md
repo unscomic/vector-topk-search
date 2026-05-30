@@ -109,6 +109,10 @@ The program also writes a small timing file next to the output path, for example
 - Add documentation that connects the vector search engine to embeddings and simple RAG demos
 - Explore optional integrations with common vector formats
 
+## Documentation
+
+- [Design notes](docs/design.md) explain the current FlatVDB and KD-tree query engines.
+
 ## Project Status
 
 This is an early-stage open-source learning project. The implementation is usable as a compact vector-search demo, but the public API and file layout may change as the project is cleaned up.
