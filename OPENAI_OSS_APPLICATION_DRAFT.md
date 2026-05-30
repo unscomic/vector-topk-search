@@ -6,7 +6,7 @@ Primary maintainer.
 
 ## Why this repository qualifies
 
-I am the primary maintainer of this early-stage open-source project. It is a lightweight C++ vector search tool for dynamic Top-K retrieval. The project supports adding vectors, deleting vectors, and querying by squared L2 distance or maximum inner product, with both a flat vector database path and a KD-tree path.
+I am the primary maintainer of VectorTopK, an early-stage open-source project. It is a lightweight C++ vector search tool for dynamic Top-K retrieval. The project supports adding vectors, deleting vectors, and querying by squared L2 distance or maximum inner product, with both a flat vector database path and a KD-tree path.
 
 Although the repository is still new and does not yet have significant stars or downloads, it has clear educational value for students and beginner developers learning embeddings, vector databases, semantic search, and retrieval-augmented generation infrastructure. I am actively turning it from a course-style prototype into a maintainable open-source project with documentation, examples, tests, and a roadmap.
 

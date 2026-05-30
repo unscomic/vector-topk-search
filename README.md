@@ -1,4 +1,4 @@
-# Vector Top-K Search
+# VectorTopK
 
 A small C++ vector search engine for dynamic Top-K nearest-neighbor queries.
 
