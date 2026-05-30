@@ -2,6 +2,8 @@
 
 A small C++ vector search engine for dynamic Top-K nearest-neighbor queries.
 
+[中文 README](README.zh-CN.md)
+
 This project started as a freshman C++ data-structure and AI-infrastructure learning project. It implements a lightweight in-memory vector database that supports inserting vectors, deleting vectors, and querying the Top-K most similar vectors by either squared L2 distance or inner product.
 
 The current goal is educational: make vector search, embeddings, and retrieval-augmented generation infrastructure easier to study from a compact C++ codebase.
