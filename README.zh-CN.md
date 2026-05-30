@@ -8,6 +8,32 @@
 
 [English README](README.md)
 
+## 快速开始
+
+如果已经配置好 `g++`：
+
+```bash
+g++ -O2 -std=c++11 -march=native src/main.cpp -o vector_topk
+./vector_topk examples/sample.in examples/sample.out
+cat examples/sample.out
+```
+
+预期输出：
+
+```text
+1 2
+3 1
+2 3
+```
+
+如果使用 Dev-C++ 自带的 MinGW 编译器，可以在 PowerShell 中运行：
+
+```powershell
+& 'C:\Program Files (x86)\Dev-Cpp\MinGW64\bin\g++.exe' -O2 -std=c++11 -march=native .\src\main.cpp -o .\vector_topk.exe
+.\vector_topk.exe .\examples\sample.in .\examples\sample.out
+Get-Content .\examples\sample.out
+```
+
 ## 功能特点
 
 - 支持动态操作：`ADD`、`DELETE`、`QUERY`

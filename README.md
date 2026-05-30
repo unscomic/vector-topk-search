@@ -8,6 +8,30 @@ This project started as a freshman Data Structures and Algorithms final project,
 
 The current goal is educational: make vector search, embeddings, and retrieval-augmented generation infrastructure easier to study from a compact C++ codebase.
 
+## Quick Start
+
+```bash
+g++ -O2 -std=c++11 -march=native src/main.cpp -o vector_topk
+./vector_topk examples/sample.in examples/sample.out
+cat examples/sample.out
+```
+
+Expected output:
+
+```text
+1 2
+3 1
+2 3
+```
+
+On Windows with the Dev-C++ bundled compiler:
+
+```powershell
+& 'C:\Program Files (x86)\Dev-Cpp\MinGW64\bin\g++.exe' -O2 -std=c++11 -march=native .\src\main.cpp -o .\vector_topk.exe
+.\vector_topk.exe .\examples\sample.in .\examples\sample.out
+Get-Content .\examples\sample.out
+```
+
 ## Features
 
 - Dynamic vector operations: `ADD`, `DELETE`, and `QUERY`
