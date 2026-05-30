@@ -64,10 +64,10 @@ Expected output:
 
 ## Build
 
-With a C++17 compiler:
+With a C++11 compiler:
 
 ```bash
-g++ -O2 -std=c++17 -march=native src/main.cpp -o vector_topk
+g++ -O2 -std=c++11 -march=native src/main.cpp -o vector_topk
 ```
 
 Or with CMake:
@@ -82,6 +82,14 @@ cmake --build build --config Release
 ```bash
 ./vector_topk examples/sample.in examples/sample.out
 cat examples/sample.out
+```
+
+On Windows PowerShell, using the Dev-C++ bundled MinGW compiler:
+
+```powershell
+& 'C:\Program Files (x86)\Dev-Cpp\MinGW64\bin\g++.exe' -O2 -std=c++11 -march=native .\src\main.cpp -o .\vector_topk.exe
+.\vector_topk.exe .\examples\sample.in .\examples\sample.out
+Get-Content .\examples\sample.out
 ```
 
 On Windows PowerShell, after building with CMake:
