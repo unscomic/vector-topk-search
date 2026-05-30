@@ -2,7 +2,7 @@
 
 A small C++ vector search engine for dynamic Top-K nearest-neighbor queries.
 
-[中文 README](README.zh-CN.md)
+[??? README](README.zh-CN.md)
 
 This project started as a freshman Data Structures and Algorithms final project, then was cleaned up as an open-source learning repository for classmates and other beginners interested in vector search. It implements a lightweight in-memory vector database that supports inserting vectors, deleting vectors, and querying the Top-K most similar vectors by either squared L2 distance or inner product.
 
@@ -127,6 +127,16 @@ Get-Content .\examples\sample.out
 
 The program also writes a small timing file next to the output path, for example `examples/sample.out.time`.
 
+## Test
+
+Run the sample and basic query regression tests with PowerShell:
+
+```powershell
+.\scripts\run_tests.ps1
+```
+
+The test runner builds `src/main.cpp`, executes the checked-in fixtures, and compares outputs against the expected files.
+
 ## Roadmap
 
 - Split the current single-file implementation into reusable headers and source files
@@ -146,3 +156,4 @@ This is an early-stage open-source learning project. The implementation is usabl
 ## License
 
 MIT License.
+
