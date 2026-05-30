@@ -1,0 +1,13 @@
+build/
+bin/
+obj/
+*.exe
+*.o
+*.obj
+*.out
+*.out.time
+*.layout
+*.depend
+*.cbp
+.vscode/
+.idea/
